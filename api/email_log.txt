@@ -1,0 +1,45 @@
+==========================================
+WAKTU: 2026-01-08 23:16:18
+KEPADA: admin@smartlearn.edu
+SUBJEK: Pendaftaran Baru: Fira Yana
+PESAN:
+=== PENDAFTARAN AKUN BARU ===
+
+Nama: Fira Yana
+Email: testing@gmail.com
+No. Telepon: 08541930194019
+
+Dikirim pada: 2026-01-08 23:16:18
+Dari IP: ::1
+
+Status: Menunggu pembuatan akun di dashboard.
+Catatan: Silakan buat akun untuk user ini di halaman administrator.
+
+Salam,
+Sistem SmartLearn
+==========================================
+
+==========================================
+WAKTU: 2026-01-08 23:16:45
+KEPADA: admin@smartlearn.edu
+SUBJEK: halo
+PESAN:
+Halo Admin SmartLearn,
+
+Anda menerima pesan baru dari pengguna:
+
+Nama: Fira
+Email: testing@gmail.com
+Subjek: halo
+Pesan:
+halo apa kabar?
+
+Dikirim pada: 2026-01-08 23:16:45
+Dari IP: ::1
+
+Silakan balas pesan ini dalam waktu 1x24 jam.
+
+Salam,
+Sistem SmartLearn
+==========================================
+
